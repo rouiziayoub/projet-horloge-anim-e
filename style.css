@@ -1,0 +1,115 @@
+@import url("https://fonts.googleapis.com/css2?family=Orbitron:wght@700&display=swap");
+
+body {
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  font-family: "Orbitron", sans-serif;
+  color: #00ffae;
+  background: linear-gradient(135deg, #1e3c72, #2a5298);
+  overflow: hidden;
+  transition: background 2s ease;
+}
+
+#pays-select {
+  margin-top: 20px;
+  padding: 8px 12px;
+  font-size: 1rem;
+  border-radius: 5px;
+  border: none;
+  outline: none;
+  background: rgba(0, 0, 0, 0.8);
+  color: #fff;
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+#pays-select:hover {
+  transform: scale(1.05);
+}
+
+#root {
+  padding: 40px 60px;
+  border-radius: 15px;
+  box-shadow: 0 0 20px #00ffae, 0 0 40px #00ffae inset;
+  background: rgba(0, 0, 0, 0.8);
+  text-align: center;
+  animation: cadreGlow 3s infinite alternate;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+#horloge-container {
+  display: flex;
+  align-items: center;
+}
+
+#horloge {
+  font-size: 80px;
+  font-weight: bold;
+  letter-spacing: 4px;
+  color: #00ffae;
+  text-shadow: 0 0 15px #00ffae, 0 0 30px #00ffae;
+  animation: glow 2s infinite alternate;
+  transition: transform 0.3s ease, color 0.5s ease;
+}
+#horloge:hover {
+  transform: scale(1.1);
+  color: #ff00c3;
+  text-shadow: 0 0 25px #ff00c3, 0 0 50px #ff00c3;
+}
+
+#drapeau {
+  font-size: 50px;
+  margin-left: 10px;
+  animation: bounce 1s infinite alternate;
+}
+
+#date {
+  margin-top: 15px;
+  font-size: 1.6rem;
+  font-weight: 400;
+  color: #ffffffaa;
+  animation: fadeIn 2s ease;
+}
+
+/* Animations */
+@keyframes glow {
+  from {
+    text-shadow: 0 0 10px #00ffae, 0 0 20px #00ffae;
+  }
+  to {
+    text-shadow: 0 0 20px #ff00c3, 0 0 40px #ff00c3;
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes cadreGlow {
+  0% {
+    box-shadow: 0 0 20px #00ffae, 0 0 40px #00ffae inset;
+  }
+  100% {
+    box-shadow: 0 0 40px #ff00c3, 0 0 60px #ff00c3 inset;
+  }
+}
+@keyframes bounce {
+  from {
+    transform: translateY(0);
+  }
+  to {
+    transform: translateY(-10px);
+  }
+}
